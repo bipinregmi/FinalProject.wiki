@@ -28,5 +28,8 @@ Anthony Haswell
 Bipin
 * Last week
   * API research (not working)
+  * Object model
+  * Image response handler
 * Up Next
   * Dependent on home view to make detail view
+  * Layout for data containment
